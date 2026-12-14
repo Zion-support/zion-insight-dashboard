@@ -1,18 +1,69 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Zion Insight Dashboard — Zion Tech Group AI App Network</title>
-<meta name="description" content="Unified KPI dashboard aggregating signals from across the app network. Part of the Zion Tech Group AI App Network.">
-<style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0b1b3a;color:#e2e8f0}main{max-width:880px;margin:0 auto;padding:56px 24px}h1{font-size:2.2rem;margin-bottom:8px}.sub{color:#94a3b8}.card{background:#132a52;border:1px solid #1e3a6e;border-radius:12px;padding:22px;margin:24px 0}input{width:100%;padding:10px;border-radius:8px;border:1px solid #334155;background:#0f2145;color:#e2e8f0;margin:6px 0;box-sizing:border-box}button{background:#22c55e;border:none;color:#052e16;font-weight:700;padding:12px 22px;border-radius:8px;cursor:pointer}#out{margin-top:14px;color:#86efac;white-space:pre-wrap}a{color:#93c5fd}nav a{margin-right:14px;font-weight:600}footer{margin-top:36px;font-size:.85rem;color:#64748b}</style></head>
-<body><main>
-<nav><a href="https://ziontechgroup.com/">Home</a><a href="https://ziontechgroup.com/apps/">App Showcase</a><a href="https://ziontechgroup.com/tools/">Tools</a><a href="https://github.com/Zion-support/zion-insight-dashboard">GitHub</a></nav>
-<h1>Zion Insight Dashboard</h1><p class="sub">Unified KPI dashboard aggregating signals from across the app network.</p>
-<div class="card"><h3>Try it</h3>
-<input id="a" placeholder="Enter a number (e.g. volume, rate, budget)"><input id="b" placeholder="Enter a second value (optional)">
-<button onclick="run()">Run</button><div id="out"></div></div>
-<div class="card"><h3>Part of the Zion AI App Network</h3>
-<p>Related apps: <a href="https://ziontechgroup.com/ai-data-engineering-hub/">ai-data-engineering-hub</a> · <a href="https://ziontechgroup.com/ai-finops-suite/">ai-finops-suite</a> · <a href="https://ziontechgroup.com/ai-customer-experience-hub/">ai-customer-experience-hub</a></p>
-<p>Explore: <a href="https://ziontechgroup.com/apps/">App Showcase</a> · <a href="https://github.com/Zion-support/zion-app-network">Master Catalog</a> · <a href="https://github.com/Zion-support/zion-apps-hub">Apps Hub</a> · <a href="https://ziontechgroup.com/discovery/">Book a Discovery Call</a></p></div>
-<footer>© 2026 Zion Tech Group · <a href="https://ziontechgroup.com">ziontechgroup.com</a> · <a href="https://github.com/Zion-support">GitHub</a></footer>
-</main>
-<script>function run(){const x=parseFloat(document.getElementById('a').value)||0;const y=parseFloat(document.getElementById('b').value)||1;const est=(x*y*0.12).toLocaleString(undefined,{maximumFractionDigits:0});document.getElementById('out').textContent="Estimated impact with Zion Insight Dashboard: ~"+est+" improvement potential.\nDemo estimate — connect your data for real results. Contact: https://ziontechgroup.com/discovery/";}</script>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zion Insight Dashboard | Zion Tech Group</title>
+<meta name="description" content="Time the verification of a dashboard value against its source.">
+<link rel="canonical" href="https://ziontechgroup.com/zion-app-network/lab/en/zion-insight-dashboard.html">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/zion-app-network/lab/en/zion-insight-dashboard.html">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/zion-app-network/lab/pt/zion-insight-dashboard.html">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/zion-app-network/lab/es/zion-insight-dashboard.html">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/zion-app-network/lab/fr/zion-insight-dashboard.html">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/zion-app-network/lab/de/zion-insight-dashboard.html">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/zion-app-network/lab/en/zion-insight-dashboard.html">
+<link rel="stylesheet" href="/zion-app-network/assets/network-guides.css">
+<link rel="stylesheet" href="/zion-app-network/assets/scenario.css">
+<script src="/zion-app-network/assets/scenario.js" defer></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="/en/">Zion Tech Group</a>
+<nav aria-label="Network directory">
+<a href="/zion-app-network/projects-en.html#p-zion-insight-dashboard">Find an app by task</a>
+<a href="/apps-network/">Apps catalog</a>
+<a href="/en/discovery/#dq">Free Discovery</a>
+</nav></div>
+<nav class="wrap languages" aria-label="Language">
+<a href="/zion-app-network/lab/en/zion-insight-dashboard.html" lang="en" hreflang="en" aria-current="page">English</a><a href="/zion-app-network/lab/pt/zion-insight-dashboard.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/zion-app-network/lab/es/zion-insight-dashboard.html" lang="es" hreflang="es">Español</a><a href="/zion-app-network/lab/fr/zion-insight-dashboard.html" lang="fr" hreflang="fr">Français</a><a href="/zion-app-network/lab/de/zion-insight-dashboard.html" lang="de" hreflang="de">Deutsch</a>
+</nav></header>
+<main class="wrap" id="main" tabindex="-1">
+<div class="lab-heading"><p class="eyebrow">Scenario calculators</p>
+<h1>Zion Insight Dashboard</h1>
+<p class="lead">Time the verification of a dashboard value against its source.</p></div>
+<div class="lab-grid">
+<form hidden data-model="impact" novalidate>
+<h2>Change the figures</h2>
+<div class="inputs">
+<label>Tasks per month<input type="number" id="a" required min="0" max="10000000" step="1" value="100" inputmode="numeric" aria-describedby="range0"><small id="range0">0 – 10000000</small></label>
+
+<label>Minutes per task<input type="number" id="b" required min="0" max="100000" step="any" value="15" inputmode="decimal" aria-describedby="range1"><small id="range1">0 – 100000</small></label>
+
+<label>Assumed reduction (%)<input type="number" id="rate" required min="0" max="100" step="any" value="12" inputmode="decimal" aria-describedby="range2"><small id="range2">0 – 100</small></label>
+</div>
+<div class="buttons"><button type="submit">Calculate</button><button type="reset">Reset example</button></div>
+<div id="out" class="reading" role="status" aria-live="polite" aria-atomic="true" data-error="Check the highlighted values. Use numbers within the indicated ranges.">
+<div class="metrics"><div><span>Hours now</span><strong>—</strong></div><div><span>Hours saved</span><strong>—</strong></div><div><span>Hours remaining</span><strong>—</strong></div></div>
+<p hidden>The percentage is an assumption. Measure the same task before and after the pilot.</p>
+</div>
+
+</form>
+<aside id="task-example"><h2>Worked example</h2><p>100 tasks at 15 minutes take 25 hours. A hypothetical 12% reduction saves 3 hours and leaves 22.</p>
+<h2>How the estimate works</h2><p>Multiply the number of tasks by the minutes per task. Divide by 60 and apply the percentage. Include review and rework in your pilot measurements.</p>
+<p class="local">Your values stay in this tab. These examples use fictional inputs.</p></aside>
+</div>
+<section class="lab-more"><h2>Try another scenario</h2>
+<nav>
+<a href="/zion-app-network/lab/en/ai-infrastructure-monitor.html">Is that CPU reading unusual? →</a>
+<a href="/zion-app-network/lab/en/ai-governance-dashboard.html">AI Governance Dashboard →</a>
+<a href="/zion-app-network/lab/en/revenue-leak-detector.html">Revenue Leak Detector →</a></nav>
+</section>
+<section class="lab-more"><h2>Related projects</h2>
+<nav><a href="/ai-data-engineering-hub/">AI Data Engineering Hub</a>
+<a href="/ai-finops-suite/">AI Finops Suite</a>
+<a href="/ai-customer-experience-hub/">AI Customer Experience Hub</a></nav></section></main>
+<footer><div class="wrap"><nav>
+<a href="/zion-app-network/projects-en.html#p-zion-insight-dashboard">Find an app by task</a>
+
+<a href="/zion-app-network/collections-en.html#guide-industry-suites-showcase">Industries and business functions</a>
+<a href="/zion-app-network/collections-en.html#sept26-data-observability">Data monitoring and reporting</a>
+<a href="https://github.com/Zion-support/zion-insight-dashboard" hreflang="en">Source on GitHub</a>
+</nav></div></footer>
 </body></html>
